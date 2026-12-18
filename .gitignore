@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+state.json
+*.state.json
+resp.bin
+proxy_ok.txt
+all.txt
+prox/
+artifacts/druid_*
+artifacts/trav_*
+artifacts/sess_*
+artifacts/java_*
+.env
